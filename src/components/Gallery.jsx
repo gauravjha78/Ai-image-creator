@@ -34,11 +34,8 @@ const Gallery = () => {
 
   return (
     <div
-      className="min-h-screen flex flex-col items-center w-full text-white font-sans px-6 py-12"
-      style={{
-        backgroundColor: "#21D4FD",
-        backgroundImage: "linear-gradient(19deg, #21D4FD 0%, #B721FF 100%)",
-      }}
+      className="min-h-screen flex flex-col items-center w-full  font-sans relative py-20 px-6 md:px-12 bg-gradient-to-br from-[#1E1A3B] via-[#2A1E5C] to-[#3B226D] text-white overflow-hidden"
+   
     >
       {/* Title with Glow Effect */}
       <h1 className="text-4xl md:text-5xl font-extrabold mb-6">
