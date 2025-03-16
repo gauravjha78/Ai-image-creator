@@ -189,7 +189,7 @@ const Home = () => {
   };
 
   return (
-   <section className="w-full  h-screen flex items-center justify-center bg-gradient-to-br from-[#1E1A3B] via-[#2A1E5C] to-[#3B226D] text-white overflow-hidden">  
+   <section className="w-full  h-auto flex items-center justify-center bg-gradient-to-br from-[#1E1A3B] via-[#2A1E5C] to-[#3B226D] text-white overflow-hidden pb-10">  
       <div className="flex  flex-col w-full max-w-6xl p-8   mrounded-3xl bg-gradient-to-br from-white/90 to-white/70 shadow-2xl backdrop-blur-md mt-20 rounded-2xl border border-white/20 justify-center">
         <div className="flex items-center gap-3 mb-6">
           <Sparkles className="w-8 h-8 text-purple-600" />
@@ -282,7 +282,7 @@ const Home = () => {
           </div>
 
           {/* Aspect Ratio Dropdown */}
-          <div className="flex flex-col">
+          <div className="flex flex-col ">
             <label className="text-sm font-medium text-gray-700 mb-2">
               Aspect Ratio
             </label>
@@ -375,7 +375,7 @@ const Home = () => {
                   {img.loading ? (
                     // Placeholder with loader
                     <div
-                      className={`${getAspectRatioClass()} bg-gray-100 flex flex-col items-center justify-center p-4`}
+                      className={`${getAspectRatioClass()} bg-gray-100 flex flex-col items-center justify-center p-4 `}
                     >
                       <Loader size="large" />
                       <p className="text-gray-500 text-sm mt-4">
@@ -385,7 +385,7 @@ const Home = () => {
                   ) : img.failed ? (
                     // Failed image placeholder
                     <div
-                      className={`${getAspectRatioClass()} bg-gray-100 flex flex-col items-center justify-center p-4`}
+                      className={`${getAspectRatioClass()} bg-gray-100 flex flex-col items-center justify-center p-4 `}
                     >
                       <div className="text-red-500 mb-2">
                         <svg
