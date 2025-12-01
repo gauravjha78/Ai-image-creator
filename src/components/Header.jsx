@@ -39,7 +39,7 @@ const Header = () => {
           </div>
 
           <div>
-            <h1 className="text-xl font-semibold text-slate-900 dark:text-white flex items-center gap-2">
+            <h1 className="text-xl font-semibold text-slate-900 dark:text-black flex items-center gap-2">
               DreamCanvas
               <span className="bg-gradient-to-r from-indigo-500 via-purple-500 to-pink-500 text-white text-xs px-2 py-0.5 rounded-full font-medium">
                 AI

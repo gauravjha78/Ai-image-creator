@@ -193,7 +193,8 @@ const Home = () => {
       <div className="flex  flex-col w-full max-w-6xl p-8   mrounded-3xl bg-gradient-to-br from-white/90 to-white/70 shadow-2xl backdrop-blur-md mt-20 rounded-2xl border border-white/20 justify-center">
         <div className="flex items-center gap-3 mb-6">
           <Sparkles className="w-8 h-8 text-purple-600" />
-          <h2 className="text-4xl font-bold bg-clip-text text-transparent bg-gradient-to-r from-purple-600 to-indigo-700">
+
+          <h2 className="text-4xl font-bold bg-clip-text text-transparent bg-gradient-to-r from-purple-600 to-indigo-700 ">
             Dream Creator
           </h2>
         </div>
